@@ -242,7 +242,7 @@ export function CourseMaterialsModal({ isOpen, onClose, course }: CourseMaterial
               </div>
               <div>
                 <span className="font-medium text-gray-600">Subject:</span>
-                <p className="text-gray-900">{course.subject}</p>
+                <p className="text-gray-900">{course.title}</p>
               </div>
               <div>
                 <span className="font-medium text-gray-600">Materials:</span>

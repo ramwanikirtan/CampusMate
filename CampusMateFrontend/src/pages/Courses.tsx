@@ -265,7 +265,9 @@ const Courses = () => {
                     </div>
                                          <div className="flex items-center gap-2 text-sm text-gray-600">
                        <Calendar className="h-4 w-4" />
-                       <span>{course.semester || 'TBA'} {course.year || 'TBA'}</span>
+                       <span>{course.semester || 'TBA'} 
+                        {/* {course.year || 'TBA'} */}
+                        </span>
                      </div>
                     <div className="flex items-center gap-2 text-sm text-gray-600">
                       <Users className="h-4 w-4" />

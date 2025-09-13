@@ -45,7 +45,7 @@ const Navigation = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2 font-bold text-xl text-primary">
             <Users className="w-8 h-8" />
-            <span>CourseMate</span>
+            <span>CampusMate</span>
           </Link>
 
           {/* Desktop Navigation */}
